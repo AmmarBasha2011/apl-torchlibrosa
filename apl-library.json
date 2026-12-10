@@ -3,7 +3,7 @@
  "package": "torchlibrosa",
  "version": "1.0.0",
  "title": "مكتبة torchlibrosa للغة APL",
- "description": "مكتبة torchlibrosa للغة APL. كلمات عربية للغة APL تلف حزمة torchlibrosa.",
+ "description": "تحويلات صوتية بأسلوب librosa في PyTorch بأسماء عربية: الطيف والتعزيز.",
  "entry": "torchlibrosa_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
